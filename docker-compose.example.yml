@@ -1,0 +1,14 @@
+services:
+  ffmpeg:
+    image: dgcosenza/ffmpeg:latest
+    read_only: true
+    network_mode: none
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=64m
+    volumes:
+      - ./media:/work
+    command: ["-hide_banner", "-version"]
