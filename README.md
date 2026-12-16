@@ -59,9 +59,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 67.0 MB, arm64: 68.0 MB` |
 | Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:d8f24a9300333fe8099611b3dbcfb7314a3557120039166762bdb582ca5bfe98` |
-| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:d8f24a9300333fe8099611b3dbcfb7314a3557120039166762bdb582ca5bfe98` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:d8f24a9300333fe8099611b3dbcfb7314a3557120039166762bdb582ca5bfe98` |
+| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:d38610b9a8d615bf1c3c793179625db24aa9d0e6b89a28c1a0eb5ceecf24f1c9` |
+| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:d38610b9a8d615bf1c3c793179625db24aa9d0e6b89a28c1a0eb5ceecf24f1c9` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:d38610b9a8d615bf1c3c793179625db24aa9d0e6b89a28c1a0eb5ceecf24f1c9` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (18 upstream-unfixed) |
 
