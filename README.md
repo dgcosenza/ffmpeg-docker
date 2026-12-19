@@ -58,15 +58,15 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | FFmpeg | `9.1` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 67.0 MB, arm64: 68.0 MB` |
-| Last verified build (UTC) | `2026-12-18` |
-| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:d10bb4133b8e4b9fd09d30a619ab1d6953e3bfe06d2131cd666901d358d83963` |
-| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:d10bb4133b8e4b9fd09d30a619ab1d6953e3bfe06d2131cd666901d358d83963` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:d10bb4133b8e4b9fd09d30a619ab1d6953e3bfe06d2131cd666901d358d83963` |
+| Compressed size (per arch) | `amd64: 67.0 MB, arm64: 67.9 MB` |
+| Last verified build (UTC) | `2026-12-19` |
+| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:e7f4fa343a83fe6eddde4ff664353378ef63f0ce5e1003db09a9b90d157c424e` |
+| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:e7f4fa343a83fe6eddde4ff664353378ef63f0ce5e1003db09a9b90d157c424e` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:e7f4fa343a83fe6eddde4ff664353378ef63f0ce5e1003db09a9b90d157c424e` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (18 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (20 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-137992` (+8 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-137992` (+10 more in CI artifacts).
 <!-- versions:end -->
 
 ---
