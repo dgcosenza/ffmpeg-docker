@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/ffmpeg` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [9.1] - 2026-12-20
+
+### Automated Daily Build
+- Verified components: FFmpeg `9.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (20 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/ffmpeg@sha256:c0361f782dd956ca5218a4552080a62cae92026cd10f09845171b803b8281b59` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [9.1] - 2026-12-19
 
 ### Automated Daily Build
