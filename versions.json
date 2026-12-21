@@ -20,12 +20,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-20",
-  "built_at_utc": "2026-12-20T13:13:11Z",
-  "image_digest": "dgcosenza/ffmpeg@sha256:c0361f782dd956ca5218a4552080a62cae92026cd10f09845171b803b8281b59",
-  "ghcr_digest": "ghcr.io/dgcosenza/ffmpeg@sha256:c0361f782dd956ca5218a4552080a62cae92026cd10f09845171b803b8281b59",
+  "build_date": "2026-12-21",
+  "built_at_utc": "2026-12-21T16:48:49Z",
+  "image_digest": "dgcosenza/ffmpeg@sha256:2db81e3f8dc49f2c9536889f03dc0792fd37a6767b66070e077439dbaaa614cf",
+  "ghcr_digest": "ghcr.io/dgcosenza/ffmpeg@sha256:2db81e3f8dc49f2c9536889f03dc0792fd37a6767b66070e077439dbaaa614cf",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",

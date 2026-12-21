@@ -60,10 +60,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 67.0 MB, arm64: 67.9 MB` |
-| Last verified build (UTC) | `2026-12-20` |
-| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:c0361f782dd956ca5218a4552080a62cae92026cd10f09845171b803b8281b59` |
-| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:c0361f782dd956ca5218a4552080a62cae92026cd10f09845171b803b8281b59` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:c0361f782dd956ca5218a4552080a62cae92026cd10f09845171b803b8281b59` |
+| Last verified build (UTC) | `2026-12-21` |
+| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:2db81e3f8dc49f2c9536889f03dc0792fd37a6767b66070e077439dbaaa614cf` |
+| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:2db81e3f8dc49f2c9536889f03dc0792fd37a6767b66070e077439dbaaa614cf` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:2db81e3f8dc49f2c9536889f03dc0792fd37a6767b66070e077439dbaaa614cf` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (20 upstream-unfixed) |
 
