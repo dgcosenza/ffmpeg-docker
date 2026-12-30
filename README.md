@@ -60,14 +60,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 67.0 MB, arm64: 67.9 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:ddf519284d613b9598159dc0cb27e2eba6afd4189a53ffa964fb32dc4c35a706` |
-| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:ddf519284d613b9598159dc0cb27e2eba6afd4189a53ffa964fb32dc4c35a706` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:ddf519284d613b9598159dc0cb27e2eba6afd4189a53ffa964fb32dc4c35a706` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/ffmpeg@sha256:556465b4a15e8f8bf91bc58c287cb0aeff262fb9c2f2be7e6f3aed9a0a81b184` |
+| GHCR mirror | `ghcr.io/dgcosenza/ffmpeg@sha256:556465b4a15e8f8bf91bc58c287cb0aeff262fb9c2f2be7e6f3aed9a0a81b184` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/ffmpeg@sha256:556465b4a15e8f8bf91bc58c287cb0aeff262fb9c2f2be7e6f3aed9a0a81b184` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-137992` (+11 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-137992` (+12 more in CI artifacts).
 <!-- versions:end -->
 
 ---
