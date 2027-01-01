@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Media & Smart Home):** Pure open-source multimedia transcoding, streaming, and conversion CLI (FFmpeg 9) compiled with x264, x265, VP9, AV1 (SVT-AV1/dav1d), Opus, and VAAPI hardware acceleration.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of pure open-source [FFmpeg 9](https://ffmpeg.org/) (`ffmpeg` + `ffprobe`) compiled with `libx264`, `libx265`, `libvpx`, `libaom`, `libdav1d`, `libsvtav1`, `libopus`, `libvorbis`, `libmp3lame`, `libwebp`, `libass`, OpenSSL, and VAAPI (zero `--enable-nonfree` codecs). Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/ffmpeg`](https://hub.docker.com/r/dgcosenza/ffmpeg)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/ffmpeg`), **GH
 | `9` | Moving | Latest verified FFmpeg 9.x build. |
 | `latest` | Moving | Latest verified FFmpeg build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -191,5 +193,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/ffmpeg-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (FFmpeg):** `GPL-2.0-or-later` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/ffmpeg-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/ffmpeg-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (FFmpeg):** `GPL-2.0-or-later` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/ffmpeg-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/HEAD:/LICENSE.md).
